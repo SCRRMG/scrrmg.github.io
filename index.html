@@ -23,7 +23,24 @@
 </style>
 </head>
 <body>
-  <h1>This heading uses the custom font</h1>
-  <p>This paragraph also uses the custom font.</p>
+<style>
+  .zoom-box {
+    width: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  .zoom-box img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+  .zoom-box:hover img {
+    transform: scale(1.1);
+  }
+</style>
+
+<div class="zoom-box">
+  <img src="images/DF51921.jpg" alt="trainnnnn">
+</div>
 </body>
 </html>
