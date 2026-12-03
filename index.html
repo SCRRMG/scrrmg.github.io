@@ -37,11 +37,45 @@
   }
 </style>
 
+  <style>
+  .image-swap {
+    position: relative;
+    display: inline-block;
+    width: 300px; /* Set your desired width */
+  }
+
+  .image-swap img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .image-swap img.hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .image-swap:hover img.hover-img {
+    opacity: 1;
+  }
+</style>
 </head>
 <body>
 
 <div class="zoom-box">
   <img src="images/DF5-1921.jpg" alt="trainnnnn" class="center-image" width="750">
 </div>
+  <div class="image-swap">
+  <img src="mrlay.webo" alt="Mr Lay">
+  <img src="mrpotter.webp" alt="Mr Potter" class="hover-img">
+</div>
 </body>
 </html>
+
+
+
+
+
